@@ -1,6 +1,4 @@
-# 📊 Salesforce Churn Predictor
-
-**Difficulty: 5/10 — Real business framing, imbalanced data**
+# 📊 Telecom Churn Predictor
 
 A telecom customer churn prediction system built with machine learning. This project demonstrates feature engineering, handling imbalanced datasets, and building an interactive prediction app.
 

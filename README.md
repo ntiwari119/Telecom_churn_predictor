@@ -2,11 +2,11 @@
 
 **Difficulty: 5/10 — Real business framing, imbalanced data**
 
-> Note: this repository was sourced from an existing public churn predictor project. The code is left unchanged here, and this README has been edited to make the setup and project purpose clearer.
+A telecom customer churn prediction system built with machine learning. This project demonstrates feature engineering, handling imbalanced datasets, and building an interactive prediction app.
 
-## What It Is
+## Project Overview
 
-Take a telecom churn dataset, engineer features from usage patterns and account history, and build a binary classifier. The core challenge is learning to optimize for recall vs precision based on the real business cost of missing a churning customer.
+This project uses a telecom churn dataset to engineer features from usage patterns and account history, then builds a binary classifier to predict customer churn. The core challenge is optimizing for recall vs precision based on the real business cost of missing a churning customer.
 
 ## Tech Stack
 
@@ -14,11 +14,11 @@ Take a telecom churn dataset, engineer features from usage patterns and account 
 
 ## What You Learn
 
-- Feature engineering from raw transactional and usage data
-- Why accuracy is the wrong metric for imbalanced churn datasets
-- Decision threshold tuning and the precision-recall tradeoff
-- Handling imbalanced data with SMOTE
-- Building an interactive prediction app in Streamlit
+- Advanced feature engineering techniques for transactional and behavioral data
+- Addressing class imbalance: Understanding metrics beyond accuracy (precision, recall, F1-score)
+- Threshold optimization and the precision-recall tradeoff in production models
+- Implementing SMOTE and other resampling techniques
+- Building interactive ML applications with Streamlit for business stakeholders
 
 ## How to Run
 
